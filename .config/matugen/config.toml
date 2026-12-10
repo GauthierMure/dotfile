@@ -28,3 +28,8 @@ post_hook = "makoctl reload"
 input_path = "~/.config/matugen/templates/mango.conf"
 output_path = "~/.config/mango/colors.conf"
 post_hook = "mmsg dispatch reload_config || mmsg -d reload_config"
+
+[templates.nvim]
+input_path = "~/.config/matugen/templates/nvim.lua"
+output_path = "~/.config/nvim/colors/matugen.lua"
+post_hook = "pkill -SIGUSR1 nvim || true"

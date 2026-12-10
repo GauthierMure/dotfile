@@ -5,3 +5,4 @@
 .config/ghostty/themes/matugen
 .config/btop/themes/matugen.theme
 *.bak*
+.config/nvim/colors/matugen.lua
