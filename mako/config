@@ -1,0 +1,23 @@
+font=JetBrainsMono Nerd Font 10
+background-color=#131828ee
+text-color=#eef2fa
+border-color=#22d3ee
+border-size=2
+border-radius=20
+padding=12
+default-timeout=5000
+
+[urgency=high]
+border-color=#e87a82
+
+[app-name=osd]
+anchor=bottom-center
+outer-margin=0,0,40,0
+width=200
+height=30
+padding=0
+border-size=1
+border-color=#4eb8cc
+progress-color=over #4eb8cc55
+text-alignment=center
+format=<span size="16000">%s</span>

@@ -1,0 +1,27 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    "display": { "separator": " ➜ ", "color": { "keys": "cyan", "output": "white" } },
+    "logo": {
+        "source": "arch",
+        "padding": { "left": 5, "right": 5 }
+    },
+    "modules": [
+        "title",
+        { "type": "custom", "format": " \u001b[46m\u001b[30m ARCHITECTURE SYSTÈME \u001b[0m", "key": " " },
+        { "type": "os", "key": "   Système   ", "format": "{3} {8}" },
+        { "type": "kernel", "key": "  󰒋 Noyau     ", "format": "{1} {2}" },
+        { "type": "shell", "key": "  󱆃 Shell     " },
+        { "type": "packages", "key": "  󰏖 Paquets   " },
+        "break",
+        { "type": "custom", "format": " \u001b[45m\u001b[30m RESSOURCES MATÉRIELLES \u001b[0m", "key": " " },
+        { "type": "host", "key": "  󰌢 Machine   " },
+        { "type": "cpu", "key": "  󰻠 CPU       ", "temp": true, "format": "{6} @ {7} - {8}" },
+        { "type": "gpu", "key": "  󰢮 GPU       ", "hideType": "all", "format": "{2}" },
+        { "type": "memory", "key": "  󰍛 Mémoire   ", "format": "{1} / {2} ({3})" },
+        "break",
+        { "type": "custom", "format": " \u001b[42m\u001b[30m RÉSEAU ET STATUT       \u001b[0m", "key": " " },
+        { "type": "localip", "key": "  󰩟 IP v4     ", "showIpv6": false },
+        { "type": "battery", "key": "  󰁹 Énergie   ", "format": "{4} ({5})" },
+        "break", "colors"
+    ]
+}

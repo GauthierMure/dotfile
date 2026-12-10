@@ -1,0 +1,103 @@
+* {
+    font-family: "JetBrainsMono Nerd Font", sans-serif;
+    font-size: 13px;
+    border: none;
+    border-radius: 0;
+}
+
+window#waybar {
+    background: rgba(19, 24, 40, 0.85);
+    color: #eef2fa;
+    border-radius: 20px;
+}
+
+#workspaces {
+    background: rgba(20, 25, 42, 0.9);
+    border-radius: 12px;
+    margin: 4px 4px;
+    padding: 0 8px;
+}
+
+#workspaces button {
+    all: unset;
+    min-width: 10px;
+    min-height: 10px;
+    margin: 8px 4px;
+    border-radius: 999px;
+    background: #8e9cc2;
+    transition: all 0.25s ease;
+}
+
+#workspaces button label {
+    font-size: 1px;
+    color: transparent;
+}
+
+#workspaces button.active,
+#workspaces button.focused {
+    min-width: 28px;
+    background: #4eb8cc;
+}
+
+#workspaces button.urgent {
+    background: #e87a82;
+}
+
+#workspaces button:hover {
+    background: #f7a899;
+}
+
+#layout {
+    padding: 0 10px;
+    margin: 4px 2px;
+    background: rgba(20, 25, 42, 0.92);
+    border-radius: 6px;
+    color: #4eb8cc;
+    font-weight: bold;
+}
+
+/* Couleur différente quand le bureau est en mode Scroller */
+#layout.S {
+    color: #f7a899;
+}
+
+#clock, #battery, #cpu, #memory, #network, #pulseaudio, #power-profiles-daemon, #custom-updates {
+    padding: 0 12px;
+    margin: 4px 0px;
+    background: rgba(20, 25, 42, 0.92);
+    border-radius: 12px;
+    color: #eef2fa;
+}
+
+#custom-updates {
+    color: #f7a899;
+}
+
+#clock {
+    color: #f7a899;
+    font-weight: bold;
+}
+
+#pulseaudio {
+    color: #4eb8cc;
+}
+
+#power-profiles-daemon.performance {
+    color: #f7a899;
+}
+
+#power-profiles-daemon.balanced {
+    padding-left: 9px;
+    padding-right: 14px;
+    color: #4eb8cc;
+}
+
+#power-profiles-daemon.power-saver {
+    padding-left: 9px;
+    padding-right: 14px;
+    color: #5eead4;
+}
+
+#battery {
+    margin-right: 4px;
+}

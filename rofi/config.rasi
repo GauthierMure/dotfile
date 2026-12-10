@@ -1,0 +1,79 @@
+configuration {
+    modi: "drun,run";
+    font: "JetBrainsMono Nerd Font 12";
+    show-icons: true;
+    drun-display-format: "{name}";
+}
+
+* {
+    bg: #131828ee;
+    bg-alt: #14192aff;
+    fg: #eef2faff;
+    fg-muted: #8e9cc2ff;
+    accent: #4eb8ccff;
+    peach: #f7a899ff;
+    background-color: transparent;
+    text-color: @fg;
+}
+
+window {
+    width: 520px;
+    background-color: @bg;
+    border: 1px solid;
+    border-color: @accent;
+    border-radius: 10px;
+    padding: 14px;
+}
+
+inputbar {
+    background-color: @bg-alt;
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin: 0 0 12px 0;
+    children: [ prompt, entry ];
+}
+
+prompt {
+    text-color: @peach;
+    margin: 0 10px 0 0;
+}
+
+entry {
+    text-color: @fg;
+    placeholder: "Rechercher...";
+    placeholder-color: @fg-muted;
+}
+
+listview {
+    lines: 7;
+    spacing: 4px;
+    border: 0px;
+}
+
+element {
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+element normal.normal,
+element alternate.normal {
+    background-color: transparent;
+    text-color: @fg-muted;
+}
+
+element selected.normal {
+    background-color: @accent;
+    text-color: #131828ff;
+}
+
+element-icon {
+    size: 20px;
+    margin: 0 10px 0 0;
+    background-color: transparent;
+}
+
+element-text {
+    background-color: transparent;
+    text-color: inherit;
+    vertical-align: 0.5;
+}

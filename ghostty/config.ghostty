@@ -1,0 +1,26 @@
+# Couleurs de base (Thème Forrest affiné)
+background = #131828
+foreground = #eef2fa
+cursor-color = #4eb8cc
+cursor-text = #131828
+selection-background = #4eb8cc
+selection-foreground = #131828
+
+# Palette ANSI (0-7 : normal, 8-15 : clair)
+palette = 0=#14192a
+palette = 1=#e87a82
+palette = 2=#5eead4
+palette = 3=#f4c08a
+palette = 4=#7889b3
+palette = 5=#d896b8
+palette = 6=#4eb8cc
+palette = 7=#eef2fa
+
+palette = 8=#4a5578
+palette = 9=#f7a899
+palette = 10=#67e8f9
+palette = 11=#fde0a7
+palette = 12=#9bb0e0
+palette = 13=#f0b2d1
+palette = 14=#22d3ee
+palette = 15=#ffffff
