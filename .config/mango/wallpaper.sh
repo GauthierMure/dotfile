@@ -11,7 +11,7 @@ fi
 
 # Génère la liste avec aperçus d'icônes pour Rofi
 selected=$(
-    find "$WALLPAPER_DIR" -maxdepth 2 -type f \( -iname "*.jpg" -o -iname "*.jpeg" -o -iname "*.png" -o -iname "*.webp" \) | sort | \
+    find -L "$WALLPAPER_DIR" -maxdepth 2 -type f \( -iname "*.jpg" -o -iname "*.jpeg" -o -iname "*.png" -o -iname "*.webp" \) | sort | \
     while read -r img; do
         printf "%s\0icon\x1f%s\n" "$(basename "$img")" "$img"
     done | \
@@ -21,7 +21,7 @@ selected=$(
 
 [ -z "$selected" ] && exit 0
 
-full_path=$(find "$WALLPAPER_DIR" -maxdepth 2 -type f -name "$selected" | head -n 1)
+full_path=$(find -L "$WALLPAPER_DIR" -maxdepth 2 -type f -name "$selected" | head -n 1)
 
 # 1. Applique le fond d'écran avec transition fluide
 awww img "$full_path" --transition-type grow --transition-pos 0.5,0.5 --transition-fps 60 --transition-duration 1
