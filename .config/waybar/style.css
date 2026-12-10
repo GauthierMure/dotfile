@@ -63,12 +63,16 @@ window#waybar {
     color: @tertiary;
 }
 
-#clock, #battery, #cpu, #memory, #network, #pulseaudio, #power-profiles-daemon, #custom-updates {
+#clock, #battery, #cpu, #memory, #network, #pulseaudio, #power-profiles-daemon, #custom-updates, #custom-vpn {
     padding: 0 12px;
     margin: 4px 0px;
     background: alpha(@background, 0.92);
     border-radius: 12px;
     color: @foreground;
+}
+
+#custom-vpn {
+    color: @secondary;
 }
 
 #custom-updates {

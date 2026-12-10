@@ -18,6 +18,7 @@
     "modules-right": [
 	"custom/updates",
         "pulseaudio",
+	"custom/vpn",
         "network",
         "cpu",
         "memory",
@@ -69,6 +70,13 @@
         "format-disconnected": "󰖪 Déconnecté",
         "tooltip-format": "{ifname} : {ipaddr}/{cidr}",
 	"on-click": "ghostty --gtk-single-instance=false --class=com.ghostty.nmtui -e nmtui"
+    },
+
+    "custom/vpn": {
+        "exec": "$HOME/.config/waybar/vpn.sh",
+        "return-type": "json",
+        "interval": 5,
+        "tooltip": true
     },
 
     "pulseaudio": {
