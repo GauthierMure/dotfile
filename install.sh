@@ -5,7 +5,7 @@ DOTFILES_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 # Paquets des dépôts officiels Arch
 OFFICIAL_PKGS=(
-    git base-devel
+    git base-devel fish neovim
     waybar mako ghostty rofi btop fastfetch
     networkmanager iwd
     power-profiles-daemon swayidle

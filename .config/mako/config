@@ -1,0 +1,29 @@
+# Police et mise en page
+font=JetBrainsMono Nerd Font 11
+width=320
+height=110
+margin=12
+padding=12
+border-size=2
+border-radius=10
+default-timeout=4000
+layer=overlay
+
+# Couleurs dynamiques (matugen)
+background-color=#101418ee
+text-color=#e0e2e8
+border-color=#9dcbfc
+progress-color=over #9dcbfc
+
+[urgency=high]
+border-color=#ffb4ab
+default-timeout=0
+
+# Section OSD (volume / luminosité centrés en bas)
+[app-name=osd]
+anchor=bottom-center
+outer-margin=0,0,40,0
+width=240
+height=60
+default-timeout=1500
+border-color=#bac8da

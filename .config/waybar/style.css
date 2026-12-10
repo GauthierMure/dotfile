@@ -1,3 +1,5 @@
+@import "colors.css";
+
 * {
     font-family: "JetBrainsMono Nerd Font", sans-serif;
     font-size: 13px;
@@ -6,13 +8,13 @@
 }
 
 window#waybar {
-    background: rgba(19, 24, 40, 0.85);
-    color: #eef2fa;
+    background: alpha(@background, 0.85);
+    color: @foreground;
     border-radius: 20px;
 }
 
 #workspaces {
-    background: rgba(20, 25, 42, 0.9);
+    background: alpha(@background, 0.9);
     border-radius: 12px;
     margin: 4px 4px;
     padding: 0 8px;
@@ -24,7 +26,7 @@ window#waybar {
     min-height: 10px;
     margin: 8px 4px;
     border-radius: 999px;
-    background: #8e9cc2;
+    background: alpha(@foreground, 0.45);
     transition: all 0.25s ease;
 }
 
@@ -36,7 +38,7 @@ window#waybar {
 #workspaces button.active,
 #workspaces button.focused {
     min-width: 28px;
-    background: #4eb8cc;
+    background: @primary;
 }
 
 #workspaces button.urgent {
@@ -44,58 +46,58 @@ window#waybar {
 }
 
 #workspaces button:hover {
-    background: #f7a899;
+    background: @tertiary;
 }
 
 #layout {
     padding: 0 10px;
     margin: 4px 2px;
-    background: rgba(20, 25, 42, 0.92);
+    background: alpha(@background, 0.92);
     border-radius: 6px;
-    color: #4eb8cc;
+    color: @primary;
     font-weight: bold;
 }
 
 /* Couleur différente quand le bureau est en mode Scroller */
 #layout.S {
-    color: #f7a899;
+    color: @tertiary;
 }
 
 #clock, #battery, #cpu, #memory, #network, #pulseaudio, #power-profiles-daemon, #custom-updates {
     padding: 0 12px;
     margin: 4px 0px;
-    background: rgba(20, 25, 42, 0.92);
+    background: alpha(@background, 0.92);
     border-radius: 12px;
-    color: #eef2fa;
+    color: @foreground;
 }
 
 #custom-updates {
-    color: #f7a899;
+    color: @tertiary;
 }
 
 #clock {
-    color: #f7a899;
+    color: @tertiary;
     font-weight: bold;
 }
 
 #pulseaudio {
-    color: #4eb8cc;
+    color: @primary;
 }
 
 #power-profiles-daemon.performance {
-    color: #f7a899;
+    color: @tertiary;
 }
 
 #power-profiles-daemon.balanced {
     padding-left: 9px;
     padding-right: 14px;
-    color: #4eb8cc;
+    color: @primary;
 }
 
 #power-profiles-daemon.power-saver {
     padding-left: 9px;
     padding-right: 14px;
-    color: #5eead4;
+    color: @secondary;
 }
 
 #battery {

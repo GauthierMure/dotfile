@@ -68,7 +68,7 @@
         "format-ethernet": "󰈀 Ethernet",
         "format-disconnected": "󰖪 Déconnecté",
         "tooltip-format": "{ifname} : {ipaddr}/{cidr}",
-	"on-click": "ghostty --gtk-single-instance=false --class=com.ghostty.impala -e impala"
+	"on-click": "ghostty --gtk-single-instance=false --class=com.ghostty.nmtui -e nmtui"
     },
 
     "pulseaudio": {
