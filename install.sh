@@ -7,7 +7,7 @@ DOTFILES_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 OFFICIAL_PKGS=(
     git base-devel fish neovim
     waybar mako ghostty rofi btop fastfetch
-    networkmanager iwd
+    networkmanager iwd matugen
     power-profiles-daemon swayidle
     brightnessctl wireplumber libnotify
     pacman-contrib ttf-jetbrains-mono-nerd
