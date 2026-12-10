@@ -15,7 +15,7 @@ OFFICIAL_PKGS=(
 
 # Paquets AUR (paru gère aussi les paquets officiels si impala est dans extra)
 AUR_PKGS=(
-    mangowc-git
+    mangowm-git
     zen-browser-bin
     fw-fanctrl-git
     impala
