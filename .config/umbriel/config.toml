@@ -79,8 +79,8 @@ blur = true
 # Applications & scripts (réutilise directement tes scripts MangoWC)
 "Mod+Return"  = "spawn ghostty"
 "Mod" = { action = "spawn rofi -show drun", repeat = false }
-"Mod+W"       = { action = "spawn ~/.config/mango/wallpaper.sh", repeat = false }
-"Mod+Shift+E" = { action = "spawn ~/.config/mango/powermenu.sh", repeat = false }
+"Mod+W"       = { action = "spawn ~/.config/umbriel/wallpaper.sh", repeat = false }
+"Mod+Shift+L" = { action = "spawn ~/.config/umbriel/powermenu.sh", repeat = false }
 "Mod+B"       = "spawn zen-browser"
 
 # Gestion des fenêtres
