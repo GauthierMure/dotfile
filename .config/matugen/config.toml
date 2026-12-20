@@ -33,3 +33,7 @@ post_hook = "mmsg dispatch reload_config || mmsg -d reload_config"
 input_path = "~/.config/matugen/templates/nvim.lua"
 output_path = "~/.config/nvim/colors/matugen.lua"
 post_hook = "pkill -SIGUSR1 nvim || true"
+
+[templates.umbriel]
+input_path = "~/.config/matugen/templates/umbriel.toml"
+output_path = "~/.config/umbriel/colors.toml"

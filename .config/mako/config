@@ -10,10 +10,10 @@ default-timeout=4000
 layer=overlay
 
 # Couleurs dynamiques (matugen)
-background-color=#101418ee
-text-color=#e0e2e8
-border-color=#9dcbfc
-progress-color=over #9dcbfc
+background-color=#111318ee
+text-color=#e1e2e9
+border-color=#a4c9fe
+progress-color=over #a4c9fe
 
 [urgency=high]
 border-color=#ffb4ab
@@ -26,4 +26,4 @@ outer-margin=0,0,40,0
 width=240
 height=60
 default-timeout=1500
-border-color=#bac8da
+border-color=#bcc7db

@@ -59,7 +59,8 @@ window#waybar {
 }
 
 /* Couleur différente quand le bureau est en mode Scroller */
-#layout.S {
+#layout.scrolling,
+#layout.stacking {
     color: @tertiary;
 }
 

@@ -1,0 +1,22 @@
+# Palette Forrest par défaut (écrasée par colors.toml dès que matugen tourne)
+[colors]
+background       = "#14192aee"
+text_primary     = "#eef2faff"
+text_muted       = "#8e9cc2ff"
+accent_primary   = "#4eb8ccff"
+accent_secondary = "#5eead4ff"
+warning          = "#f7a899ff"
+error            = "#e87a82ff"
+insert_hint      = "#4eb8cc88"
+backdrop         = "#14192aff"
+shadow           = "#0a0d16cc"
+
+[colors.border]
+focused   = "#4eb8ccff"
+unfocused = "#2a3352ff"
+outer     = "#14192aff"
+
+[colors.overview]
+background_tint      = "#14192acc"
+workspace_background = "#1c233bff"
+badge                = "#f7a899ff"

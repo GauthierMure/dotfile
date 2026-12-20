@@ -1,0 +1,147 @@
+# ==============================================================================
+# Configuration Umbriel - Port de l'environnement MangoWC (Framework 13)
+# ==============================================================================
+
+# forrest.toml charge le thème par défaut, puis colors.toml (matugen) l'écrase
+[include.optional]
+files = ["forrest.toml", "colors.toml"]
+
+# --- Ecran --------------------------------------------------------------------
+[output.eDP-1]
+scale = 1.5
+
+# --- Général & Autostart ------------------------------------------------------
+[general]
+mod_key = "Super"
+xwayland = true
+show_cheatsheet = false
+autostart = [
+    "awww-daemon",
+    "waybar",
+    "mako",
+    "swayidle -w",
+]
+
+# --- Layout (dwindle / scrolling / master / stacking) -------------------------
+[layout]
+mode = "dwindle"
+gap = 8
+extent_presets = [0.333, 0.5, 0.667]
+
+# --- Apparence (bordures, coins arrondis, flou, ombres) -----------------------
+[appearance]
+prefer_no_csd = true
+border_width = 2
+outer_border_width = 0
+corner_radius = 10
+
+[appearance.blur]
+enabled = true
+optimized = true
+passes = 2
+radius = 5
+
+[appearance.shadow]
+enabled = true
+softness = 12
+offset_x = 0
+offset_y = 4
+
+# --- Périphériques (Clavier FR & Pavé tactile Framework 13) -------------------
+[input.keyboard]
+layout = "fr"
+
+[input.touchpad]
+tap = true
+natural_scroll = true
+left_handed = false
+
+[input.touchpad.gestures.three_finger]
+up = "workspaces"
+down = "workspaces"
+left = "workspaces"
+right = "workspaces"
+
+[input.touchpad.gestures.four_finger]
+up = "overview"
+down = "overview_spread"
+left = "none"
+right = "none"
+
+# --- Règles de fenêtres -------------------------------------------------------
+[[window_rule]]
+blur = true
+
+# --- Raccourcis clavier -------------------------------------------------------
+[keybinds]
+# Désactive le lanceur Noctalia lié à la touche Super seule par défaut
+
+# Applications & scripts (réutilise directement tes scripts MangoWC)
+"Mod+Return"  = "spawn ghostty"
+"Mod" = { action = "spawn rofi -show drun", repeat = false }
+"Mod+W"       = { action = "spawn ~/.config/mango/wallpaper.sh", repeat = false }
+"Mod+Shift+E" = { action = "spawn ~/.config/mango/powermenu.sh", repeat = false }
+"Mod+B"       = "spawn zen-browser"
+
+# Gestion des fenêtres
+"Mod+Q"       = { action = "window-close", repeat = false }
+"Mod+F"       = { action = "window-toggle-fullscreen", repeat = false }
+"Mod+V"       = { action = "window-toggle-floating", repeat = false }
+"Mod+O"       = { action = "overview-toggle", repeat = false }
+"Mod+Tab"     = { action = "workspace-set-layout toggle", repeat = false }
+"Mod+Shift+R" = { action = "config-reload", repeat = false }
+
+# Scratchpad
+"Mod+Shift+Space" = { action = "window-move-to-scratchpad", repeat = false }
+"Mod+Space"       = { action = "scratchpad-toggle", repeat = false }
+
+# Navigation (flèches & Vim H/J/K/L)
+"Mod+Left"  = "window-focus-left"
+"Mod+Right" = "window-focus-right"
+"Mod+Up"    = "window-focus-up"
+"Mod+Down"  = "window-focus-down"
+"Mod+H"     = "window-focus-left"
+"Mod+L"     = "window-focus-right"
+"Mod+K"     = "window-focus-up"
+"Mod+J"     = "window-focus-down"
+
+# Déplacement des fenêtres
+"Mod+Shift+Left"  = "window-move-left"
+"Mod+Shift+Right" = "window-move-right"
+"Mod+Shift+Up"    = "window-move-up"
+"Mod+Shift+Down"  = "window-move-down"
+
+# Redimensionnement
+"Mod+R"           = "window-cycle-primary-extent"
+"Mod+Ctrl+Left"       = "window-modify-primary-extent -0.05"
+"Mod+Ctrl+Right"       = "window-modify-primary-extent +0.05"
+
+# Workspaces 1 à 9 (clavier AZERTY FR : touches & é " ' ( - è _ ç)
+"Mod+ampersand"  = "workspace-switch --index 1"
+"Mod+eacute"     = "workspace-switch --index 2"
+"Mod+quotedbl"   = "workspace-switch --index 3"
+"Mod+apostrophe" = "workspace-switch --index 4"
+"Mod+parenleft"  = "workspace-switch --index 5"
+"Mod+minus"      = "workspace-switch --index 6"
+"Mod+egrave"     = "workspace-switch --index 7"
+"Mod+underscore" = "workspace-switch --index 8"
+"Mod+ccedilla"   = "workspace-switch --index 9"
+
+"Mod+Shift+ampersand"  = "window-move-to-workspace --index 1"
+"Mod+Shift+eacute"     = "window-move-to-workspace --index 2"
+"Mod+Shift+quotedbl"   = "window-move-to-workspace --index 3"
+"Mod+Shift+apostrophe" = "window-move-to-workspace --index 4"
+"Mod+Shift+parenleft"  = "window-move-to-workspace --index 5"
+"Mod+Shift+minus"      = "window-move-to-workspace --index 6"
+"Mod+Shift+egrave"     = "window-move-to-workspace --index 7"
+"Mod+Shift+underscore" = "window-move-to-workspace --index 8"
+"Mod+Shift+ccedilla"   = "window-move-to-workspace --index 9"
+
+# Captures d'écran natives Umbriel
+
+# Volume & Luminosité (actifs même écran verrouillé)
+"XF86AudioRaiseVolume"  = { action = "spawn wpctl set-volume -l 1.5 @DEFAULT_AUDIO_SINK@ 5%+", allow_when_locked = true }
+"XF86AudioLowerVolume"  = { action = "spawn wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-", allow_when_locked = true }
+"XF86AudioMute"         = { action = "spawn wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle", allow_when_locked = true }
+"XF86MonBrightnessUp"   = { action = "spawn brightnessctl set +5%", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn brightnessctl set 5%-", allow_when_locked = true }

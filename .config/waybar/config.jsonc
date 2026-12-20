@@ -8,9 +8,9 @@
     "spacing": 4,
 
     "modules-left": [
-        "mango/workspaces",
-	"mango/layout",
-        "mango/window"
+       	"umbriel/workspaces",
+    	"umbriel/layout",
+    	"umbriel/window"
     ],
     "modules-center": [
         "clock"
@@ -27,25 +27,26 @@
         "tray"
     ],
 
-    "mango/workspaces": {
-        "format": "",
-        "on-click": "activate",
-        "on-click-right": "toggle",
-        "hide-empty": true
+    "umbriel/workspaces": {
+    "format": "{icon}",
+    "format-icons": {
+        "default": "",
+        "focused": "",
+        "active": ""
+    	}
     },
 
-    "mango/layout": {
-    "format": "󰕰 {symbol}",
-    "format-T": "󰙀 Tile",
-    "format-S": "󰌌 Scroll",
-    "format-M": "󰊓 Monocle",
-    "format-G": "󰕴 Grid"
-    },
+    "umbriel/layout": {
+    	"format": "󰕰 {layout}",
+    	"format-scrolling": "󰕰 Scroll",
+    	"format-dwindle": "󰕰 Tile",
+    	"format-master": "󰕰 Master",
+    	"format-stacking": "󰕰 Stack"
+     },
 
-    "mango/window": {
-        "format": "{}",
-        "max-length": 45,
-        "separate-outputs": true
+    "umbriel/window": {
+    	"format": "{title}",
+    	"max-length": 45
     },
 
     "clock": {

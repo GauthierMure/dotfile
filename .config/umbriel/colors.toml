@@ -1,0 +1,22 @@
+# Couleurs générées automatiquement par matugen
+[colors]
+background       = "#111318ee"
+text_primary     = "#e1e2e9ff"
+text_muted       = "#c3c6cfff"
+accent_primary   = "#a4c9feff"
+accent_secondary = "#bcc7dbff"
+warning          = "#d9bde3ff"
+error            = "#ffb4abff"
+insert_hint      = "#a4c9fe88"
+backdrop         = "#111318ff"
+shadow           = "#000000cc"
+
+[colors.border]
+focused   = "#a4c9feff"
+unfocused = "#43474eff"
+outer     = "#191c20ff"
+
+[colors.overview]
+background_tint      = "#111318cc"
+workspace_background = "#1d2024ff"
+badge                = "#d9bde3ff"
